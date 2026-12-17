@@ -1,5 +1,7 @@
 # SafeRNAi
 
+[![SafeRNAi CI](https://github.com/felipepittadev/portfolio_bioinfo/actions/workflows/ci.yml/badge.svg)](https://github.com/felipepittadev/portfolio_bioinfo/actions/workflows/ci.yml)
+
 Triagem em lote de janelas candidatas de dsRNA e sinalização de k-mers exatos em referências de organismos não-alvo. Projeto pessoal de portfólio em bioinformática.
 
 > **Limite científico:** um match exato indica um hazard potencial de sequência. Não prediz eficácia, exposição, silenciamento ou dano, e não substitui validação experimental nem busca de alinhamentos com mismatches.
@@ -56,6 +58,7 @@ portfolio_bioinfo/
 │   ├── paper_safernai.md
 │   ├── pitch_evolutta.md
 │   ├── deck_outline.md
+│   ├── release_v1.0.0.md
 │   ├── SafeRNAi_pitch_9slides.pptx
 │   └── figures/           # figuras incluídas no artigo e na apresentação
 ├── .github/workflows/ci.yml  # testes, build Docker e smoke test HTTP no GitHub
@@ -199,6 +202,8 @@ A apresentação editável de 9 slides está em `docs/SafeRNAi_pitch_9slides.ppt
 pip install -r requirements-dev.txt
 python scripts/build_pitch_deck.py
 ~~~
+
+As notas preparadas para a primeira release estão em `docs/release_v1.0.0.md`.
 
 ## Próximos passos
 
