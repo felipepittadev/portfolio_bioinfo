@@ -12,11 +12,11 @@ O fluxo principal usa sequências biológicas reais, disponibilizadas publicamen
 
 Os pacotes foram importados e verificados neste projeto em **17 de dezembro de 2026**. A data original de download dos ZIPs não estava registrada e, portanto, não é presumida aqui. Os metadados originais, incluindo README, data_summary.tsv, assembly_data_report.jsonl, dataset_catalog.json e md5sum.txt, estão em downloads/sf, downloads/ha e downloads/am.
 
-| Espécie / uso | Assembly | Assembly accession | FASTA usado | Bytes | MD5 |
+| Espécie / uso | Assembly | Assembly accession | FASTA | Bytes | MD5 |
 | --- | --- | --- | --- | ---: | --- |
-| Spodoptera frugiperda / alvo | AGI-APGP_CSIRO_Sfru_2.0 | GCF_023101765.2 | downloads/sf/rna.fna | 121072616 | c93d04a88ab94de9f4ef4721bbbc6556 |
-| Helicoverpa armigera / segundo alvo | ASM3070526v1 | GCF_030705265.1 | data/secondary/helicoverpa_armigera_GCF_030705265.1_rna.fna | 84669989 | 76559fab47a88349b60210fdbf29e369 |
-| Apis mellifera / não-alvo | Amel_HAv3.1 | GCF_003254395.2 | data/offtarget/apis_mellifera_GCF_003254395.2_rna.fna | 102943247 | 4d67e40e4d03eebb3e51be0f96817b33 |
+| Spodoptera frugiperda / alvo | AGI-APGP_CSIRO_Sfru_2.0 | GCF_023101765.2 | RNA FASTA local | 121072616 | c93d04a88ab94de9f4ef4721bbbc6556 |
+| Helicoverpa armigera / segundo alvo | ASM3070526v1 | GCF_030705265.1 | RNA FASTA local | 84669989 | 76559fab47a88349b60210fdbf29e369 |
+| Apis mellifera / não-alvo | Amel_HAv3.1 | GCF_003254395.2 | RNA FASTA local | 102943247 | 4d67e40e4d03eebb3e51be0f96817b33 |
 
 Registros públicos dos assemblies: [S. frugiperda](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_023101765.2/), [H. armigera](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030705265.1/) e [A. mellifera](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003254395.2/). A referência de S. frugiperda usa NCBI Annotation Release 102.
 
@@ -128,7 +128,7 @@ A suíte cobre normalização, descarte de k-mers com bases ambíguas, orientaç
 
 ### Execução integrada de referência
 
-Em 17 de dezembro de 2026, a CLI foi executada com os seis FASTAs de `data/targets`, o transcriptoma de *A. mellifera* como referência não-alvo e o transcriptoma de *H. armigera* como segundo alvo. Parâmetros: janela de 250 nt, passo de 25 nt e k-mer de 21 nt. O CSV completo desta execução está versionável em `reports/reference_screen_2026-12-17.csv`; novas saídas da interface continuam em `outputs/`.
+Em 17 de dezembro de 2026, a CLI foi executada com os seis FASTAs de `data/targets`, o transcriptoma de *A. mellifera* como referência não-alvo e o transcriptoma de *H. armigera* como segundo alvo. Parâmetros: janela de 250 nt, passo de 25 nt e k-mer de 21 nt. O CSV completo desta execução está versionado em [`reports/reference_screen_2026-12-17.csv`](reports/reference_screen_2026-12-17.csv); novas saídas da interface continuam em `outputs/`.
 
 | Transcrito | Janelas | Sem match exato em *A. mellifera* | Com ao menos um match exato em *H. armigera* |
 | --- | ---: | ---: | ---: |
@@ -158,7 +158,7 @@ O controle negativo aleatório determinístico (seed 42) gerou 0/71 janelas com 
 
 ![Sensibilidade ao tamanho de k](docs/figures/fig4_k_sweep.png)
 
-A comparação demonstra sensibilidade dos alertas ao comprimento do k-mer; não identifica um k biologicamente “correto”. Os tempos e a comparação exata estão registrados em `reports/benchmark.json`, e os CSVs em `reports/sweep_k*.csv`. A execução k=21 levou 222,47 s após otimizar a validação dos k-mers ambíguos; as 559 linhas continuam idênticas ao resultado anterior. A Figura 4 mostra o sweep.
+A comparação demonstra sensibilidade dos alertas ao comprimento do k-mer; não identifica um k biologicamente “correto”. Os tempos e a comparação exata estão registrados em [`reports/benchmark.json`](reports/benchmark.json), e os dados completos estão em [`reports/sweep_k19.csv`](reports/sweep_k19.csv), [`reports/sweep_k21.csv`](reports/sweep_k21.csv) e [`reports/sweep_k23.csv`](reports/sweep_k23.csv). A Figura 4 abaixo resume o sweep; a metodologia detalhada e as outras figuras estão no [artigo técnico](docs/paper_safernai.md).
 
 Essas contagens representam apenas a triagem implementada: presença de k-mers de 21 nt idênticos, considerando também a orientação reverso-complementar, nos transcriptomas fornecidos. Match em *H. armigera* não comprova ortologia ou conservação funcional; ausência de match exato não exclui similaridade com mismatches. O score é uma heurística de priorização, não uma probabilidade de eficácia ou segurança. As coordenadas se referem ao transcrito completo. Cada registro FASTA é tratado separadamente: isoformas do mesmo gene não são agrupadas e podem contribuir como registros distintos para as contagens. As coordenadas CDS usadas na tabela regional foram consultadas nos seis registros GenBank/RefSeq e estão arquivadas em `reports/refseq_cds_features.json`; a análise principal ainda varre o transcrito inteiro, sem filtrar janelas por região.
 
@@ -166,7 +166,7 @@ Essas contagens representam apenas a triagem implementada: presença de k-mers d
 
 As coordenadas CDS oficiais dos seis transcritos foram consultadas no NCBI e arquivadas em `reports/refseq_cds_features.json`. Cinco janelas de actin-5C com alerta ficam em UTR (uma na 5′ UTR e quatro na 3′ UTR); as dez janelas de chitin synthase B com alerta ficam dentro da CDS segundo essas coordenadas. Os IDs de referência estão em `reports/alert_inspection.json`.
 
-A suíte local cobre os casos de regressão documentados acima. O workflow `.github/workflows/ci.yml` está preparado para executar pytest, construir a imagem Docker e conferir a resposta HTTP do container. A validação remota depende de publicar/conectar este projeto a um repositório GitHub e enviar o workflow; Docker não está disponível neste ambiente local.
+A suíte local cobre os casos de regressão documentados acima. O workflow [`.github/workflows/ci.yml`](.github/workflows/ci.yml) está ativo no [repositório público](https://github.com/felipepittadev/portfolio_bioinfo) e executa pytest, build da imagem Docker e verificação HTTP do container. O commit `bffbe48` teve execução aprovada; a execução do commit `35ce03e` e dos commits seguintes deve ser conferida na aba [Actions](https://github.com/felipepittadev/portfolio_bioinfo/actions/workflows/ci.yml).
 
 As extensões abaixo ficam para uma versão posterior e não bloqueiam o MVP de triagem por k-mers exatos:
 
@@ -196,18 +196,18 @@ docker run --rm -p 7860:7860 -v "$(Get-Location)/data:/app/data" -v "$(Get-Locat
 
 ## Apresentação
 
-A apresentação editável de 9 slides está em `docs/SafeRNAi_pitch_9slides.pptx`. Para reconstruí-la a partir das figuras do projeto, instale as dependências de desenvolvimento e rode:
+A apresentação editável de 9 slides está disponível em [SafeRNAi_pitch_9slides.pptx](docs/SafeRNAi_pitch_9slides.pptx). Para reconstruí-la a partir das figuras do projeto, instale as dependências de desenvolvimento e rode:
 
 ~~~powershell
 pip install -r requirements-dev.txt
 python scripts/build_pitch_deck.py
 ~~~
 
-As notas preparadas para a primeira release estão em `docs/release_v1.0.0.md`.
+As notas preparadas para a primeira release estão em [Release v1.0.0](docs/release_v1.0.0.md).
 
 ## Próximos passos
 
-1. Publicar o projeto e confirmar o workflow CI/Docker em um repositório GitHub.
+1. Conferir a execução CI/Docker do commit mais recente na aba [GitHub Actions](https://github.com/felipepittadev/portfolio_bioinfo/actions/workflows/ci.yml).
 2. Repetir o benchmark e medir memória antes de publicar alegações gerais de desempenho.
 3. Para uma versão posterior, avaliar mismatches, expressão por estágio e agrupamento por gene/locus.
 
