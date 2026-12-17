@@ -1,0 +1,168 @@
+{
+  "total_windows": 559,
+  "zero_hit_windows": 479,
+  "flagged_windows": 80,
+  "flag_vs_kmers_mismatch": 0,
+  "genes": [
+    {
+      "accession": "XM_035576360.2",
+      "gene": "actin-5C (controle)",
+      "windows": 64,
+      "zero_hit_windows": 11,
+      "flagged_windows": 53,
+      "flagged_pct": 82.8,
+      "max_offtarget_kmers": 27,
+      "max_offtarget_tx": 8,
+      "mean_dual_pct": 47.8,
+      "max_dual_pct": 83.91,
+      "mean_gc_pct": 56.4,
+      "top_window": "700-950 (93.06)",
+      "regions": {
+        "5' UTR": [
+          5,
+          1
+        ],
+        "CDS/UTR": [
+          20,
+          20
+        ],
+        "CDS": [
+          35,
+          28
+        ],
+        "3' UTR": [
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "accession": "XM_035574848.2",
+      "gene": "beta-tubulin (controle)",
+      "windows": 56,
+      "zero_hit_windows": 39,
+      "flagged_windows": 17,
+      "flagged_pct": 30.4,
+      "max_offtarget_kmers": 7,
+      "max_offtarget_tx": 2,
+      "mean_dual_pct": 9.6,
+      "max_dual_pct": 25.22,
+      "mean_gc_pct": 50.8,
+      "top_window": "1350-1600 (92.48)",
+      "regions": {
+        "CDS/UTR": [
+          13,
+          7
+        ],
+        "CDS": [
+          43,
+          10
+        ]
+      }
+    },
+    {
+      "accession": "XM_050696839.1",
+      "gene": "chitin synthase B (chs-2-like)",
+      "windows": 190,
+      "zero_hit_windows": 180,
+      "flagged_windows": 10,
+      "flagged_pct": 5.3,
+      "max_offtarget_kmers": 6,
+      "max_offtarget_tx": 8,
+      "mean_dual_pct": 1.59,
+      "max_dual_pct": 18.26,
+      "mean_gc_pct": 48.4,
+      "top_window": "2550-2800 (90.65)",
+      "regions": {
+        "CDS/UTR": [
+          17,
+          0
+        ],
+        "CDS": [
+          173,
+          10
+        ]
+      }
+    },
+    {
+      "accession": "XM_035597059.2",
+      "gene": "endochitinase",
+      "windows": 107,
+      "zero_hit_windows": 107,
+      "flagged_windows": 0,
+      "flagged_pct": 0.0,
+      "max_offtarget_kmers": 0,
+      "max_offtarget_tx": 0,
+      "mean_dual_pct": 8.02,
+      "max_dual_pct": 28.7,
+      "mean_gc_pct": 45.6,
+      "top_window": "25-275 (92.87)",
+      "regions": {
+        "CDS/UTR": [
+          15,
+          0
+        ],
+        "CDS": [
+          57,
+          0
+        ],
+        "3' UTR": [
+          35,
+          0
+        ]
+      }
+    },
+    {
+      "accession": "XM_035598428.2",
+      "gene": "hemolin",
+      "windows": 50,
+      "zero_hit_windows": 50,
+      "flagged_windows": 0,
+      "flagged_pct": 0.0,
+      "max_offtarget_kmers": 0,
+      "max_offtarget_tx": 0,
+      "mean_dual_pct": 1.03,
+      "max_dual_pct": 5.22,
+      "mean_gc_pct": 48.0,
+      "top_window": "775-1025 (90.52)",
+      "regions": {
+        "CDS/UTR": [
+          10,
+          0
+        ],
+        "CDS": [
+          40,
+          0
+        ]
+      }
+    },
+    {
+      "accession": "XM_035581014.2",
+      "gene": "SWEET1",
+      "windows": 92,
+      "zero_hit_windows": 92,
+      "flagged_windows": 0,
+      "flagged_pct": 0.0,
+      "max_offtarget_kmers": 0,
+      "max_offtarget_tx": 0,
+      "mean_dual_pct": 2.83,
+      "max_dual_pct": 19.13,
+      "mean_gc_pct": 35.1,
+      "top_window": "175-425 (91.91)",
+      "regions": {
+        "CDS/UTR": [
+          18,
+          0
+        ],
+        "CDS": [
+          17,
+          0
+        ],
+        "3' UTR": [
+          57,
+          0
+        ]
+      }
+    }
+  ]
+}

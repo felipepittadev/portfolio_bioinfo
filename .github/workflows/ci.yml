@@ -1,0 +1,56 @@
+name: SafeRNAi CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Run regression suite
+        run: python -m pytest -v
+
+      - name: Build Docker image
+        run: docker build --tag safernai:ci .
+
+      - name: Start container and check HTTP response
+        shell: bash
+        run: |
+          docker run --detach --name safernai-ci --publish 7860:7860 safernai:ci
+          python - <<'PY'
+          import time
+          import urllib.error
+          import urllib.request
+
+          url = "http://127.0.0.1:7860/"
+          for attempt in range(30):
+              try:
+                  with urllib.request.urlopen(url, timeout=5) as response:
+                      if response.status == 200:
+                          print("Gradio respondeu HTTP 200")
+                          break
+              except (OSError, urllib.error.URLError):
+                  if attempt == 29:
+                      raise
+                  time.sleep(2)
+          else:
+              raise RuntimeError("O container não respondeu dentro do prazo")
+          PY
+          docker logs safernai-ci
+          docker rm --force safernai-ci

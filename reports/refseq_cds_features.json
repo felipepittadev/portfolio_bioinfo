@@ -1,0 +1,37 @@
+{
+  "source": "NCBI Nucleotide E-utilities efetch, db=nuccore, rettype=gb, retmode=text",
+  "retrieved_utc": "2026-12-17",
+  "coordinate_convention": "GenBank CDS locations are 1-based inclusive; values below are contiguous transcript coordinates.",
+  "records": [
+    {
+      "accession": "XM_035576360.2",
+      "definition": "actin-5C (LOC118264039), transcript variant X1",
+      "cds_location": "362..1492"
+    },
+    {
+      "accession": "XM_035574848.2",
+      "definition": "tubulin beta chain (LOC118263072)",
+      "cds_location": "168..1499"
+    },
+    {
+      "accession": "XM_050696839.1",
+      "definition": "chitin synthase chs-2-like (LOC118273105), transcript variant X1",
+      "cds_location": "181..4755"
+    },
+    {
+      "accession": "XM_035597059.2",
+      "definition": "endochitinase (LOC118278006)",
+      "cds_location": "111..1778"
+    },
+    {
+      "accession": "XM_035598428.2",
+      "definition": "hemolin (LOC118278953)",
+      "cds_location": "116..1372"
+    },
+    {
+      "accession": "XM_035581014.2",
+      "definition": "sugar transporter SWEET1 (LOC118267186)",
+      "cds_location": "181..870"
+    }
+  ]
+}

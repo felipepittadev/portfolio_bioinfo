@@ -1,0 +1,41 @@
+{
+  "generated_utc": "2026-12-17T20:16:51+00:00",
+  "platform": "Windows 11; Python 3.13.7",
+  "reference_run": {
+    "k": 21,
+    "window": 250,
+    "step": 25,
+    "elapsed_seconds": 222.47,
+    "windows": 559,
+    "exact_csv_equivalence": true,
+    "memory_profiled": false
+  },
+  "sweep_runs": [
+    {
+      "k": 19,
+      "elapsed_seconds": 227.7,
+      "windows": 559,
+      "flagged": 166,
+      "zero_hit": 393,
+      "flagged_pct": 29.7
+    },
+    {
+      "k": 21,
+      "elapsed_seconds": null,
+      "windows": 559,
+      "flagged": 80,
+      "zero_hit": 479,
+      "flagged_pct": 14.31,
+      "note": "reused previously generated reference CSV"
+    },
+    {
+      "k": 23,
+      "elapsed_seconds": 224.21,
+      "windows": 559,
+      "flagged": 70,
+      "zero_hit": 489,
+      "flagged_pct": 12.52
+    }
+  ],
+  "note": "Elapsed times are single-run wall-clock observations, not statistical benchmarks; no repeated timing or memory profiling was performed."
+}

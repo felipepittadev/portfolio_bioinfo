@@ -1,0 +1,86 @@
+{
+  "generated_utc": "2026-12-17T19:42:09.849404+00:00",
+  "python": "3.13.7",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "datasets": {
+    "targets": [
+      {
+        "file": "data/targets/sf_actin5c_control_XM_035576360.2.fasta",
+        "size_bytes": 1976,
+        "size_mib": 0.0,
+        "sha256": "a34d8aaa7b1dac04cfb2760af9a992ae8e4506a6e5ae7dd0c4494909b13ac55e",
+        "n_records": 1,
+        "total_nt": 1811,
+        "ambiguous_chars": 0
+      },
+      {
+        "file": "data/targets/sf_beta_tubulin_control_XM_035574848.2.fasta",
+        "size_bytes": 1762,
+        "size_mib": 0.0,
+        "sha256": "34dd63b1ecf313e45c7f04c9b1141104acaa9a64122df94501e876048b60a149",
+        "n_records": 1,
+        "total_nt": 1618,
+        "ambiguous_chars": 0
+      },
+      {
+        "file": "data/targets/sf_chitin_synthase_b_XM_050696839.1.fasta",
+        "size_bytes": 5243,
+        "size_mib": 0.01,
+        "sha256": "7037e74223d2f7e17793182d17864f3ddd283a8863f4463aad1da9d6b4244fe6",
+        "n_records": 1,
+        "total_nt": 4956,
+        "ambiguous_chars": 0
+      },
+      {
+        "file": "data/targets/sf_chitinase_XM_035597059.2.fasta",
+        "size_bytes": 3070,
+        "size_mib": 0.0,
+        "sha256": "0c45682f7effa1e5db0ca1366ef86bf2a0e64cb4576cfb19fbff82132e16ffa8",
+        "n_records": 1,
+        "total_nt": 2887,
+        "ambiguous_chars": 0
+      },
+      {
+        "file": "data/targets/sf_hemolin_XM_035598428.2.fasta",
+        "size_bytes": 1597,
+        "size_mib": 0.0,
+        "sha256": "d0ac066cd5f16cf1e5c95c43668f46d0414ede80443bf04cc20033a0fa426aeb",
+        "n_records": 1,
+        "total_nt": 1468,
+        "ambiguous_chars": 0
+      },
+      {
+        "file": "data/targets/sf_sweet1_XM_035581014.2.fasta",
+        "size_bytes": 2690,
+        "size_mib": 0.0,
+        "sha256": "4601b1421604ad9fd596cb86a78d7e6a1cbac60e0fb7cabc134e8d864093249b",
+        "n_records": 1,
+        "total_nt": 2510,
+        "ambiguous_chars": 0
+      }
+    ],
+    "offtarget": [
+      {
+        "file": "data/offtarget/apis_mellifera_GCF_003254395.2_rna.fna",
+        "size_bytes": 102943247,
+        "size_mib": 98.17,
+        "sha256": "87332ce8ca62e5f743aba22e4041f665b618a9243813125c05e0054e743cd43e",
+        "n_records": 27887,
+        "total_nt": 98645700,
+        "ambiguous_chars": 127
+      }
+    ],
+    "secondary": [
+      {
+        "file": "data/secondary/helicoverpa_armigera_GCF_030705265.1_rna.fna",
+        "size_bytes": 84669989,
+        "size_mib": 80.75,
+        "sha256": "21bc4c522be3068c83e8c7d02e8bba3726b9846d37b1752e4d2a6cf4d5aae198",
+        "n_records": 26313,
+        "total_nt": 80706955,
+        "ambiguous_chars": 821
+      }
+    ]
+  }
+}

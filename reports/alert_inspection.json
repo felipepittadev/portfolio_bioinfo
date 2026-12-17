@@ -1,0 +1,289 @@
+{
+  "note": "Coordenadas CDS oficiais consultadas nos registros RefSeq; regiões das janelas conferidas contra CDS em coordenadas 1-based inclusivas. Hits são pareamentos exatos de 21 nt.",
+  "actin5c_utr_hits": [
+    {
+      "accession": "XM_035576360.2",
+      "window": "100-350",
+      "region": "5UTR",
+      "offtarget_kmers": 1,
+      "offtarget_transcripts": 1,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_026445179.1",
+      "reference_records": [
+        {
+          "description": "XM_026445179.1 PREDICTED: Apis mellifera probable serine/threonine-protein kinase clkA (LOC113219237), partial mRNA",
+          "length_nt": 2098
+        }
+      ]
+    },
+    {
+      "accession": "XM_035576360.2",
+      "window": "1525-1775",
+      "region": "3UTR",
+      "offtarget_kmers": 1,
+      "offtarget_transcripts": 4,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_026442739.1,apis_mellifera_GCF_003254395.2_rna|XM_026442740.1,apis_mellifera_GCF_003254395.2_rna|XM_026442741.1,apis_mellifera_GCF_003254395.2_rna|XM_026442742.1",
+      "reference_records": [
+        {
+          "description": "XM_026442739.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X1, mRNA",
+          "length_nt": 5949
+        },
+        {
+          "description": "XM_026442740.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X2, mRNA",
+          "length_nt": 6051
+        },
+        {
+          "description": "XM_026442741.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X3, mRNA",
+          "length_nt": 4248
+        },
+        {
+          "description": "XM_026442742.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X4, mRNA",
+          "length_nt": 4209
+        }
+      ]
+    },
+    {
+      "accession": "XM_035576360.2",
+      "window": "1550-1800",
+      "region": "3UTR",
+      "offtarget_kmers": 1,
+      "offtarget_transcripts": 4,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_026442739.1,apis_mellifera_GCF_003254395.2_rna|XM_026442740.1,apis_mellifera_GCF_003254395.2_rna|XM_026442741.1,apis_mellifera_GCF_003254395.2_rna|XM_026442742.1",
+      "reference_records": [
+        {
+          "description": "XM_026442739.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X1, mRNA",
+          "length_nt": 5949
+        },
+        {
+          "description": "XM_026442740.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X2, mRNA",
+          "length_nt": 6051
+        },
+        {
+          "description": "XM_026442741.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X3, mRNA",
+          "length_nt": 4248
+        },
+        {
+          "description": "XM_026442742.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X4, mRNA",
+          "length_nt": 4209
+        }
+      ]
+    },
+    {
+      "accession": "XM_035576360.2",
+      "window": "1500-1750",
+      "region": "3UTR",
+      "offtarget_kmers": 1,
+      "offtarget_transcripts": 4,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_026442739.1,apis_mellifera_GCF_003254395.2_rna|XM_026442740.1,apis_mellifera_GCF_003254395.2_rna|XM_026442741.1,apis_mellifera_GCF_003254395.2_rna|XM_026442742.1",
+      "reference_records": [
+        {
+          "description": "XM_026442739.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X1, mRNA",
+          "length_nt": 5949
+        },
+        {
+          "description": "XM_026442740.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X2, mRNA",
+          "length_nt": 6051
+        },
+        {
+          "description": "XM_026442741.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X3, mRNA",
+          "length_nt": 4248
+        },
+        {
+          "description": "XM_026442742.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X4, mRNA",
+          "length_nt": 4209
+        }
+      ]
+    },
+    {
+      "accession": "XM_035576360.2",
+      "window": "1561-1811",
+      "region": "3UTR",
+      "offtarget_kmers": 1,
+      "offtarget_transcripts": 4,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_026442739.1,apis_mellifera_GCF_003254395.2_rna|XM_026442740.1,apis_mellifera_GCF_003254395.2_rna|XM_026442741.1,apis_mellifera_GCF_003254395.2_rna|XM_026442742.1",
+      "reference_records": [
+        {
+          "description": "XM_026442739.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X1, mRNA",
+          "length_nt": 5949
+        },
+        {
+          "description": "XM_026442740.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X2, mRNA",
+          "length_nt": 6051
+        },
+        {
+          "description": "XM_026442741.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X3, mRNA",
+          "length_nt": 4248
+        },
+        {
+          "description": "XM_026442742.1 PREDICTED: Apis mellifera uncharacterized PE-PGRS family protein PE_PGRS20-like (LOC107964958), transcript variant X4, mRNA",
+          "length_nt": 4209
+        }
+      ]
+    }
+  ],
+  "chs2_hits": [
+    {
+      "accession": "XM_050696839.1",
+      "window": "2275-2525",
+      "region": "CDS",
+      "offtarget_kmers": 3,
+      "offtarget_transcripts": 8,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_006563310.3,apis_mellifera_GCF_003254395.2_rna|XM_016915247.2,apis_mellifera_GCF_003254395.2_rna|XM_016915248.2,apis_mellifera_GCF_003254395.2_rna|XM_016915249.2,apis_mellifera_GCF_003254395.2_rna|XM_016915250.2,apis_mellifera_GCF_003254395.2_rna|XM_016915251.2,apis_mellifera_GCF_003254395.2_rna|XM_026443736.1,apis_mellifera_GCF_003254395.2_rna|XM_026443737.1"
+    },
+    {
+      "accession": "XM_050696839.1",
+      "window": "2375-2625",
+      "region": "CDS",
+      "offtarget_kmers": 6,
+      "offtarget_transcripts": 8,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_006563310.3,apis_mellifera_GCF_003254395.2_rna|XM_016915247.2,apis_mellifera_GCF_003254395.2_rna|XM_016915248.2,apis_mellifera_GCF_003254395.2_rna|XM_016915249.2,apis_mellifera_GCF_003254395.2_rna|XM_016915250.2,apis_mellifera_GCF_003254395.2_rna|XM_016915251.2,apis_mellifera_GCF_003254395.2_rna|XM_026443736.1,apis_mellifera_GCF_003254395.2_rna|XM_026443737.1"
+    },
+    {
+      "accession": "XM_050696839.1",
+      "window": "2400-2650",
+      "region": "CDS",
+      "offtarget_kmers": 6,
+      "offtarget_transcripts": 8,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_006563310.3,apis_mellifera_GCF_003254395.2_rna|XM_016915247.2,apis_mellifera_GCF_003254395.2_rna|XM_016915248.2,apis_mellifera_GCF_003254395.2_rna|XM_016915249.2,apis_mellifera_GCF_003254395.2_rna|XM_016915250.2,apis_mellifera_GCF_003254395.2_rna|XM_016915251.2,apis_mellifera_GCF_003254395.2_rna|XM_026443736.1,apis_mellifera_GCF_003254395.2_rna|XM_026443737.1"
+    },
+    {
+      "accession": "XM_050696839.1",
+      "window": "2425-2675",
+      "region": "CDS",
+      "offtarget_kmers": 6,
+      "offtarget_transcripts": 8,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_006563310.3,apis_mellifera_GCF_003254395.2_rna|XM_016915247.2,apis_mellifera_GCF_003254395.2_rna|XM_016915248.2,apis_mellifera_GCF_003254395.2_rna|XM_016915249.2,apis_mellifera_GCF_003254395.2_rna|XM_016915250.2,apis_mellifera_GCF_003254395.2_rna|XM_016915251.2,apis_mellifera_GCF_003254395.2_rna|XM_026443736.1,apis_mellifera_GCF_003254395.2_rna|XM_026443737.1"
+    },
+    {
+      "accession": "XM_050696839.1",
+      "window": "2450-2700",
+      "region": "CDS",
+      "offtarget_kmers": 6,
+      "offtarget_transcripts": 8,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_006563310.3,apis_mellifera_GCF_003254395.2_rna|XM_016915247.2,apis_mellifera_GCF_003254395.2_rna|XM_016915248.2,apis_mellifera_GCF_003254395.2_rna|XM_016915249.2,apis_mellifera_GCF_003254395.2_rna|XM_016915250.2,apis_mellifera_GCF_003254395.2_rna|XM_016915251.2,apis_mellifera_GCF_003254395.2_rna|XM_026443736.1,apis_mellifera_GCF_003254395.2_rna|XM_026443737.1"
+    },
+    {
+      "accession": "XM_050696839.1",
+      "window": "2475-2725",
+      "region": "CDS",
+      "offtarget_kmers": 6,
+      "offtarget_transcripts": 8,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_006563310.3,apis_mellifera_GCF_003254395.2_rna|XM_016915247.2,apis_mellifera_GCF_003254395.2_rna|XM_016915248.2,apis_mellifera_GCF_003254395.2_rna|XM_016915249.2,apis_mellifera_GCF_003254395.2_rna|XM_016915250.2,apis_mellifera_GCF_003254395.2_rna|XM_016915251.2,apis_mellifera_GCF_003254395.2_rna|XM_026443736.1,apis_mellifera_GCF_003254395.2_rna|XM_026443737.1"
+    },
+    {
+      "accession": "XM_050696839.1",
+      "window": "2300-2550",
+      "region": "CDS",
+      "offtarget_kmers": 6,
+      "offtarget_transcripts": 8,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_006563310.3,apis_mellifera_GCF_003254395.2_rna|XM_016915247.2,apis_mellifera_GCF_003254395.2_rna|XM_016915248.2,apis_mellifera_GCF_003254395.2_rna|XM_016915249.2,apis_mellifera_GCF_003254395.2_rna|XM_016915250.2,apis_mellifera_GCF_003254395.2_rna|XM_016915251.2,apis_mellifera_GCF_003254395.2_rna|XM_026443736.1,apis_mellifera_GCF_003254395.2_rna|XM_026443737.1"
+    },
+    {
+      "accession": "XM_050696839.1",
+      "window": "2325-2575",
+      "region": "CDS",
+      "offtarget_kmers": 6,
+      "offtarget_transcripts": 8,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_006563310.3,apis_mellifera_GCF_003254395.2_rna|XM_016915247.2,apis_mellifera_GCF_003254395.2_rna|XM_016915248.2,apis_mellifera_GCF_003254395.2_rna|XM_016915249.2,apis_mellifera_GCF_003254395.2_rna|XM_016915250.2,apis_mellifera_GCF_003254395.2_rna|XM_016915251.2,apis_mellifera_GCF_003254395.2_rna|XM_026443736.1,apis_mellifera_GCF_003254395.2_rna|XM_026443737.1"
+    },
+    {
+      "accession": "XM_050696839.1",
+      "window": "2350-2600",
+      "region": "CDS",
+      "offtarget_kmers": 6,
+      "offtarget_transcripts": 8,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_006563310.3,apis_mellifera_GCF_003254395.2_rna|XM_016915247.2,apis_mellifera_GCF_003254395.2_rna|XM_016915248.2,apis_mellifera_GCF_003254395.2_rna|XM_016915249.2,apis_mellifera_GCF_003254395.2_rna|XM_016915250.2,apis_mellifera_GCF_003254395.2_rna|XM_016915251.2,apis_mellifera_GCF_003254395.2_rna|XM_026443736.1,apis_mellifera_GCF_003254395.2_rna|XM_026443737.1"
+    },
+    {
+      "accession": "XM_050696839.1",
+      "window": "2500-2750",
+      "region": "CDS",
+      "offtarget_kmers": 6,
+      "offtarget_transcripts": 8,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_006563310.3,apis_mellifera_GCF_003254395.2_rna|XM_016915247.2,apis_mellifera_GCF_003254395.2_rna|XM_016915248.2,apis_mellifera_GCF_003254395.2_rna|XM_016915249.2,apis_mellifera_GCF_003254395.2_rna|XM_016915250.2,apis_mellifera_GCF_003254395.2_rna|XM_016915251.2,apis_mellifera_GCF_003254395.2_rna|XM_026443736.1,apis_mellifera_GCF_003254395.2_rna|XM_026443737.1"
+    }
+  ],
+  "beta_tubulin_top5": [
+    {
+      "accession": "XM_035574848.2",
+      "window": "950-1200",
+      "region": "CDS",
+      "offtarget_kmers": 7,
+      "offtarget_transcripts": 2,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_392313.7,apis_mellifera_GCF_003254395.2_rna|XM_394471.5"
+    },
+    {
+      "accession": "XM_035574848.2",
+      "window": "975-1225",
+      "region": "CDS",
+      "offtarget_kmers": 7,
+      "offtarget_transcripts": 2,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_392313.7,apis_mellifera_GCF_003254395.2_rna|XM_394471.5"
+    },
+    {
+      "accession": "XM_035574848.2",
+      "window": "1000-1250",
+      "region": "CDS",
+      "offtarget_kmers": 7,
+      "offtarget_transcripts": 2,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_392313.7,apis_mellifera_GCF_003254395.2_rna|XM_394471.5"
+    },
+    {
+      "accession": "XM_035574848.2",
+      "window": "1025-1275",
+      "region": "CDS",
+      "offtarget_kmers": 7,
+      "offtarget_transcripts": 2,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_392313.7,apis_mellifera_GCF_003254395.2_rna|XM_394471.5"
+    },
+    {
+      "accession": "XM_035574848.2",
+      "window": "1050-1300",
+      "region": "CDS",
+      "offtarget_kmers": 7,
+      "offtarget_transcripts": 2,
+      "sample_offtarget_ids": "apis_mellifera_GCF_003254395.2_rna|XM_392313.7,apis_mellifera_GCF_003254395.2_rna|XM_394471.5"
+    }
+  ],
+  "actin_reference_descriptions_source": "FASTA headers from local NCBI Datasets RefSeq transcriptome GCF_003254395.2",
+  "reference_locus_summary": {
+    "actin5c_5utr_hit": {
+      "locus": "LOC113219237",
+      "annotation": "probable serine/threonine-protein kinase clkA",
+      "transcript_accession": "XM_026445179.1",
+      "transcript_status": "partial mRNA"
+    },
+    "actin5c_3utr_hits": {
+      "locus": "LOC107964958",
+      "annotation": "uncharacterized PE-PGRS family protein PE_PGRS20-like",
+      "transcript_accessions": [
+        "XM_026442739.1",
+        "XM_026442740.1",
+        "XM_026442741.1",
+        "XM_026442742.1"
+      ],
+      "transcript_variants": [
+        "X1",
+        "X2",
+        "X3",
+        "X4"
+      ],
+      "distinct_loci": 1
+    },
+    "chs2_hits": {
+      "locus": "LOC412215",
+      "annotation": "chitin synthase chs-2",
+      "distinct_transcript_accessions": 8,
+      "transcript_variants": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5",
+        "X6",
+        "X7",
+        "X8"
+      ]
+    }
+  },
+  "interpretation_note": "Locus/product labels and transcript variants are copied from the local Apis RefSeq FASTA headers. The four actin-5C 3UTR reference IDs represent four transcript variants of one locus, not four independently identified genes."
+}

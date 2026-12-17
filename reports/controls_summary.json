@@ -1,0 +1,20 @@
+{
+  "method": "One combined k=21 scan against complete Apis and Helicoverpa references; controls and six baseline targets shared a run.",
+  "negative_random_seed42": {
+    "windows": 71,
+    "flagged": 0,
+    "zero_hit": 71,
+    "flagged_pct": 0.0
+  },
+  "positive_apis_transcript": {
+    "source_transcript": "NM_001010975.1",
+    "windows": 11,
+    "flagged": 11,
+    "zero_hit": 0,
+    "flagged_pct": 100.0
+  },
+  "baseline_reproduction": {
+    "rows": 559,
+    "matches_reference_exactly": true
+  }
+}

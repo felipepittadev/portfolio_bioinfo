@@ -1,0 +1,33 @@
+{
+  "baseline_k21": {
+    "windows": 559,
+    "flagged": 80,
+    "zero_hit": 479,
+    "flagged_pct": 14.31
+  },
+  "note": "k=21 reaproveita o CSV de refer\u00eancia; este protocolo s\u00f3 faz duas varreduras completas, para k=19 e k=23.",
+  "updated_utc": "2026-12-17T20:16:51+00:00",
+  "k19": {
+    "k": 19,
+    "elapsed_seconds": 227.7,
+    "windows": 559,
+    "flagged": 166,
+    "zero_hit": 393,
+    "flagged_pct": 29.7
+  },
+  "k23": {
+    "k": 23,
+    "elapsed_seconds": 224.21,
+    "windows": 559,
+    "flagged": 70,
+    "zero_hit": 489,
+    "flagged_pct": 12.52
+  },
+  "k21_reused_baseline": {
+    "windows": 559,
+    "flagged": 80,
+    "zero_hit": 479,
+    "flagged_pct": 14.31,
+    "exact_csv_equivalence": true
+  }
+}
